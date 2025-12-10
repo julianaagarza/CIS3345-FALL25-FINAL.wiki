@@ -64,3 +64,6 @@ Descriptions reference evidence without exposing sensitive content.
 
 ---
 
+## Team
+- **Juliana Garza:** Lead Forensic Documentation & Environment Specialist
+- **Jaime Knott:** Forensic Analysis Specialist
