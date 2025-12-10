@@ -35,20 +35,16 @@ Descriptions reference evidence without exposing sensitive content.
 
 ## Table of Contents  
 
-1. [Chain of Custody & Evidence Intake](Chain-of-Custody=&-Evidence-Intake)   
-   Documentation of evidence receipt, hash verification, and preservation workflow.
+1. [Chain of Custody & Evidence Intake](Chain-of-Custody-&-Evidence-Intake)
 
-2. [Environment Setup & Reproduction Guide](Environment-Setup-&-Reproduction-Guide)  
-   Step-by-step VM setup instructions, forensic folder structure, required tools, and configuration details.
+2. [Environment Setup & Reproduction Guide](Environment-Setup-&-Reproduction-Guide)
 
-3. [Investigative Methodology](Investigative-Methodology)  
-   Overview of how each evidence category was analyzed and why each step matters.
+3. [Investigative Methodology](Investigative-Methodology)
 
-4. [Consolidated Timeline of Events](Consolidated-Timeline-of-Events)  
-   Chronological reconstruction aligning metadata, emails, network activity, and log data.
+4. [Consolidated Timeline of Events](Consolidated-Timeline-of-Events)
 
-5. [Findings, Conclusion, and Recommendations](Findings,-Conclusion,-and-Recommendations)  
-   Final interpretation tying all evidence together and actionable recommendations for organizational controls.
+5. [Findings, Conclusion, and Recommendations](Findings,-Conclusion,-and-Recommendations)
+
 
 ---
 
